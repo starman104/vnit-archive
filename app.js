@@ -1,3 +1,7 @@
+// the ball cursor until everything on screen has arrived
+document.documentElement.classList.add('booting');
+addEventListener('load', () => document.documentElement.classList.remove('booting'));
+
 // The site's own folder. Pinned down first, so files are still found after the address changes to a sub-folder.
 const online = location.protocol.startsWith('http');
 const ROOT_URL = new URL('./', document.baseURI).href;
@@ -281,6 +285,7 @@ function offlinePages() {
   });
 }
 async function load(url, body) {
+  body.parentElement.classList.add('loading');   // arrow with the spinning ball
   try {
     const res = await fetch(url);
     if (!res.ok) throw 0;
@@ -292,6 +297,7 @@ async function load(url, body) {
   }), { root: body, rootMargin: '400px' });
   body.querySelectorAll('figure[data-label]').forEach(fig => { fig.textContent = fig.dataset.label; seen.observe(fig); });
   groupBoxes(body);
+  body.parentElement.classList.remove('loading');
 }
 // Aqua group boxes: each heading sits above a box holding what follows it
 function groupBoxes(body) {

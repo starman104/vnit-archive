@@ -522,3 +522,13 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: def
 @keyframes aqua-pulse { to { filter: brightness(1.14) saturate(1.15); } }
 @media (max-width: 560px) { #alert .inner { flex-direction: column; gap: 14px; padding: 18px; } }
 @media (prefers-reduced-motion: reduce) { #alert button.default { animation: none; } }
+
+/* ---------- Aqua cursors (the numbers are each cursor's click point) ---------- */
+html, body, button, input, label, summary { cursor: url("Assets/Cursors/arrow.png") 2 2, default; }
+a[href], a[href] *, #player, #alert button, .item.drive, .item.ext, .row-item.drive, .row-item.ext,
+.item.drive *, .item.ext *, .row-item.drive *, .row-item.ext * { cursor: url("Assets/Cursors/hand.png") 13 9, pointer; }
+.rz.nw, .rz.se { cursor: url("Assets/Cursors/resize-nwse.png") 16 17, nwse-resize; }
+.rz.ne, .rz.sw { cursor: url("Assets/Cursors/resize-nesw.png") 16 17, nesw-resize; }
+button:disabled, button:disabled * { cursor: url("Assets/Cursors/no.png") 16 16, not-allowed; }
+.win.loading, .win.loading * { cursor: url("Assets/Cursors/progress.png") 2 2, progress; }
+html.booting, html.booting * { cursor: url("Assets/Cursors/wait.png") 16 16, wait; }

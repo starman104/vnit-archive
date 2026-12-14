@@ -532,3 +532,5 @@ a[href], a[href] *, #player, #alert button, .item.drive, .item.ext, .row-item.dr
 button:disabled, button:disabled * { cursor: url("Assets/Cursors/no.png") 16 16, not-allowed; }
 .win.loading, .win.loading * { cursor: url("Assets/Cursors/progress.png") 2 2, progress; }
 html.booting, html.booting * { cursor: url("Assets/Cursors/wait.png") 16 16, wait; }
+.rz.e, .rz.w { cursor: url("Assets/Cursors/resize-ew.png") 16 16, ew-resize; }
+.rz.n, .rz.s { cursor: url("Assets/Cursors/resize-ns.png") 16 16, ns-resize; }
